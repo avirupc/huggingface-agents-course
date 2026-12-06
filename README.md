@@ -20,7 +20,7 @@ Here, I will:
 
 The following syllabus and course descriptions are adapted from the [official Hugging Face AI Agents Course introduction](https://huggingface.co/learn/agents-course/unit0/introduction).
 
-### Main Units
+### 📚 Main Units
 
 | Unit | Topic | Description |
 |:---:|---|---|
@@ -50,6 +50,16 @@ The recommended pace is **one chapter per week**, with approximately **3–4 hou
 <img src="https://huggingface.co/datasets/agents-course/course-images/resolve/main/en/unit0/recommended-pace.jpg" alt="Hugging Face AI Agents Course – Recommended Learning Pace" width="100%"/>
 
 ---
+
+### 📝 Notes on Course Materials and Personal Annotations
+
+For this course, I noticed that Hugging Face provides an option to copy the entire chapter in Markdown format, a feature I haven't come across in the other courses. I will use these copied contents as the README.md files for the corresponding chapters in this repository.
+
+Any additional study notes, personal observations, or comments that I add will be clearly distinguished from the original course material. Depending on the context, I will:
+
+- Add them at the end of the relevant chapter's README.md.
+- Include them within the relevant sections of a chapter's README.md, clearly indicating that they are my own notes or comments.
+- Create separate files dedicated to additional notes and observations, where appropriate.
 
 This repository will grow as I learn, experiment, make mistakes, and build things along the way.
 
