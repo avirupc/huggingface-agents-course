@@ -1,5 +1,7 @@
 # What is an Agent?
 
+[Chapter Link](https://huggingface.co/learn/agents-course/unit1/what-are-agents)
+
 By the end of this section, you'll feel comfortable with the concept of agents and their various applications in AI.
 
 To explain what an Agent is, let's start with an analogy.
